@@ -4,12 +4,6 @@
 [submodule "random-keyboard-parts.pretty"]
 	path = random-keyboard-parts.pretty
 	url = https://github.com/ai03-2725/random-keyboard-parts.pretty
-[submodule "Type-C.pretty"]
-	path = Type-C.pretty
-	url = https://github.com/ai03-2725/Type-C.pretty
 [submodule "Unified-Daughterboard"]
 	path = Unified-Daughterboard
-	url = https://github.com/ai03-2725/Unified-Daughterboard
-[submodule "bakeneko-60"]
-	path = bakeneko-60
-	url = https://github.com/kkatano/bakeneko-60
+	url = https://github.com/Unified-Daughterboard/UDB-C-Legacy
