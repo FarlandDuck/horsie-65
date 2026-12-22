@@ -1,0 +1,11 @@
+ID	Name	Designator	Footprint	Quantity	Manufacturer Part	Manufacturer	Supplier	Supplier Part	Price
+"1"	"TPD4E05U06DQAR"	"U1"	"USON-10_2.5X1.0MM_P0.5MM"	"1"	"TPD4E05U06DQAR"	"TI"	"LCSC"	"C138714"	"0.256"
+"2"	"60R@100MHz"	"L1"	"L_1206_3216METRIC"	"1"	"MLB3216-600P4A(f)"	"ML"	"LCSC"	"C33600"	"0.015"
+"3"	"5.1k"	"R2,R1"	"R_0603"	"2"	"ETCR0603F5K10K9"	"ResistorToday"	"LCSC"	"C365441"	"0.004"
+"4"	"ASMD1206-150"	"F1"	"FUSE_1206_3216METRIC"	"1"	"ASMD1206-200"	"JDTFUSE"	"LCSC"	"C135342"	"0.073"
+"5"	"SMF9.0CA"	"D1"	"D_SOD-123_BIDIRECTIONAL"	"1"	"SMF9.0CA"	"(MDD) Jiangsu Yutai Elec"	"LCSC"	"C123799"	"0.033"
+"6"	"TYPE-C-31-M12_13"	"J1"	"TYPE-C-31-M-12"	"1"	"TYPE-C-31-M-12"	"Rectangular Connectors - Contacts"	"LCSC"	"C165948"	"0.249"
+"7"	"Mount-M2"	"MH1,MH2,MH3,MH4"	"GENERIC-MOUNTHOLE"	"4"	""	""	""	""	""
+"8"	"SM04B-SRSS-TB(LF)(SN)"	"J2"	"JST-SR-4"	"1"	"A1002WR-S-4P"	"Changjiang Connectors"	"LCSC"	"C239522"	"0.216"
+"9"	"Unified-Daughterboard-Logo"	"G1"	"UNIFIED-DAUGHTERBOARD-LOGO.PRETTY"	"1"	""	""	""	""	""
+"10"	"Unified-Daughterboard-Name"	"G2"	"UNIFIED-DAUGHTERBOARD-NAME.PRETTY"	"1"	""	""	""	""	""
