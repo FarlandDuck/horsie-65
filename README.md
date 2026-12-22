@@ -8,6 +8,13 @@ separate Unified Daughterboard (C3) on a 4-pin JST-SR cable.
 
 *Drawn from the manufacturing files; colours are illustrative.*
 
+## The case
+
+Machined 6061 aluminum, gasket mounted, powder coated. This is the bottom half:
+
+![Bottom case, inside](docs/bottom-case-inside.png)
+![Bottom case, underside](docs/bottom-case-underside.png)
+
 ## What was ordered
 
 Version 1.0.0, ordered from JLCPCB on 12 May 2022. The files are in [`manufacturing/`](manufacturing):
@@ -25,8 +32,9 @@ Version 1.0.0, ordered from JLCPCB on 12 May 2022. The files are in [`manufactur
 | `local.pretty/` | Logo footprints |
 | `manufacturing/` | Gerber and drill files sent to JLCPCB |
 | `firmware/` | QMK/VIA firmware |
-| `case/` | Plate drawings, 3D board model and case render |
-| `docs/` | Board pictures, logo artwork, [parts list](docs/parts-list.csv) with LCSC part numbers |
+| `case/` | Case, plate, foam and weight: [what's there](case/README.md) |
+| `daughterboard/` | Order files for the USB daughterboard |
+| `docs/` | Pictures, logo artwork, [parts list](docs/parts-list.csv) with LCSC part numbers, [costs](docs/costs.csv), [estimated cost per keyboard](docs/cost-per-keyboard.csv) |
 
 ## Opening it
 
