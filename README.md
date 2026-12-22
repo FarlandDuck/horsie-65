@@ -25,6 +25,7 @@ Version 1.0.0, ordered from JLCPCB on 12 May 2022. The files are in [`manufactur
 | `local.pretty/` | Logo footprints |
 | `manufacturing/` | Gerber and drill files sent to JLCPCB |
 | `firmware/` | QMK/VIA firmware |
+| `case/` | Plate drawings, 3D board model and case render |
 | `docs/` | Board pictures, logo artwork, [parts list](docs/parts-list.csv) with LCSC part numbers |
 
 ## Opening it
