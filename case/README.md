@@ -2,8 +2,7 @@
 
 ![Case render](case-render.png)
 
-**The original Fusion 360 designs are probably lost** (they were on a deactivated school account).
-These files are what survives. `bottom-case.stl` is the best record of the case shape.
+**The original Fusion 360 designs are probably lost.** These files are what survives. `bottom-case.stl` is the best record of the case shape.
 
 | Path | What it is |
 |---|---|
@@ -28,5 +27,3 @@ These files are what survives. `bottom-case.stl` is the best record of the case 
 | `machining/top-case/` | `2065` operation 2, `2066` operation 3, `2067` and `2068` operations 4 and 5. `after-op1.stl` is the part after a first operation, still in its plate of stock |
 | `machining/weight/` | October 2023 programs, matched to the weight by their 11.125 inch stock. Later versions seem to be partial re-runs |
 | `machining/waterjet/` | `5065` is the plate. `1065` is probably the top case's first cut. `3060` is a single 12 inch cut, purpose unknown |
-
-The school username was removed from the CNC program headers. Nothing else in them was changed.

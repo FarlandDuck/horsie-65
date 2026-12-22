@@ -15,8 +15,8 @@ This was a first project, shared as is, with no promise that it will work for yo
 - The board was ordered, soldered and used, as shown in the videos.
 - The case files are incomplete: the original CAD is probably lost. See [case/](case/README.md).
 - The firmware was written for a 2022 version of QMK and may need changes for a current one.
-- The repo was tidied up in December 2026. The board and schematic files weren't changed, but the
-  project hasn't been reopened in KiCad since.
+- The KiCad files are the 2022 originals, but the library setup was updated in 2026 and hasn't been
+  tested in KiCad since.
 
 ## Videos
 
@@ -34,7 +34,7 @@ Machined 6061 aluminum, gasket mounted, powder coated. This is the bottom half:
 
 Version 1.0.0, ordered from JLCPCB on 12 May 2022. The files are in [`manufacturing/`](manufacturing):
 `pcb.zip` is the upload package, and the loose files are its contents. They match
-`horsie-65.kicad_pcb`. **Don't regenerate or overwrite them.**
+`horsie-65.kicad_pcb`.
 
 ## Files
 
@@ -43,7 +43,7 @@ Version 1.0.0, ordered from JLCPCB on 12 May 2022. The files are in [`manufactur
 | `horsie-65.kicad_pcb` | Board layout |
 | `horsie-65.sch`, `matrix.sch` | Schematic: controller, and key matrix |
 | `horsie-65.pro`, `fp-lib-table`, `sym-lib-table` | KiCad project and library lists |
-| `horsie-65-cache.lib` | Copy of every schematic symbol used. Keep it |
+| `horsie-65-cache.lib` | Schematic symbols used by the project, so it opens even if a library is missing |
 | `local.pretty/` | Logo footprints |
 | `manufacturing/` | Gerber and drill files sent to JLCPCB |
 | `firmware/` | QMK/VIA firmware |
