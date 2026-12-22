@@ -8,6 +8,11 @@ separate Unified Daughterboard (C3) on a 4-pin JST-SR cable.
 
 *Drawn from the manufacturing files; colours are illustrative.*
 
+## Videos
+
+1. [Designing, soldering and programming the PCB](https://www.youtube.com/watch?v=qXeD4k4cafE)
+2. [Designing and machining the case](https://www.youtube.com/watch?v=AB50oG0tGfQ)
+
 ## The case
 
 Machined 6061 aluminum, gasket mounted, powder coated. This is the bottom half:
