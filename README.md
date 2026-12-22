@@ -8,6 +8,16 @@ separate Unified Daughterboard (C3) on a 4-pin JST-SR cable.
 
 *Drawn from the manufacturing files; colours are illustrative.*
 
+## Before you build this
+
+This was a first project, shared as is, with no promise that it will work for you.
+
+- The board was ordered, soldered and used, as shown in the videos.
+- The case files are incomplete: the original CAD is probably lost. See [case/](case/README.md).
+- The firmware was written for a 2022 version of QMK and may need changes for a current one.
+- The repo was tidied up in December 2026. The board and schematic files weren't changed, but the
+  project hasn't been reopened in KiCad since.
+
 ## Videos
 
 1. [Designing, soldering and programming the PCB](https://www.youtube.com/watch?v=qXeD4k4cafE)
@@ -50,3 +60,13 @@ Made with KiCad 5.1.4. The part libraries are submodules, so clone with:
 Libraries: [MX_Alps_Hybrid](https://github.com/ai03-2725/MX_Alps_Hybrid.pretty),
 [random-keyboard-parts](https://github.com/ai03-2725/random-keyboard-parts.pretty) and
 [Unified Daughterboard](https://github.com/Unified-Daughterboard/UDB-C-Legacy), all by ai03.
+
+## License
+
+Copyright 2022-2023 Horsierer.
+
+- **Hardware and everything not listed below:** [CERN-OHL-P-2.0](LICENSE). Use, change, make and
+  sell it, but keep the notices and credit.
+- **`firmware/`:** GPL-2.0-or-later. [License text](firmware/LICENSE).
+- **`daughterboard/`:** ai03's Unified Daughterboard, [MIT](daughterboard/LICENSE).
+- **Library submodules:** by ai03, under their own terms.
